@@ -98,14 +98,14 @@
   .featured-item .title { font-size: 15px; line-height: 1.7; color: #1E211C; }
   .featured-item .title:hover { color: #3E6B4A; }
   .featured-item .event { font-size: 13px; color: #868B7E; margin-top: 4px; }
-  .featured-item .event:hover { color: #3E6B4A; }
+  .featured-item a.event:hover { color: #3E6B4A; }
 
   .output-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
   .output-cols h3 { font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #868B7E; margin: 0 0 20px; font-weight: 500; }
   .talk-row { display: grid; grid-template-columns: 92px 1fr; gap: 16px; padding: 12px 0; border-top: 1px solid #E9EBE3; font-size: 14.5px; align-items: baseline; }
   .talk-row .date { font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; color: #868B7E; }
   .talk-row .event { display: block; color: #868B7E; font-size: 13px; margin-top: 2px; }
-  .talk-row .event:hover { color: #3E6B4A; }
+  .talk-row a.event:hover { color: #3E6B4A; }
   details.more-talks { margin-top: 18px; }
   details.more-talks summary { cursor: pointer; list-style: none; font-size: 14px; color: #3E6B4A; }
   details.more-talks summary::-webkit-details-marker { display: none; }
@@ -292,7 +292,7 @@
         <div id="books-list"></div>
         <div class="community">
           <h3>COMMUNITY</h3>
-          <div class="item"><a href="https://jenkins.jp/" target="_blank" rel="noopener">Jenkinsユーザー会</a>：Jenkinsユーザーカンファレンスの開催など。Jenkins World 2017 で <a href="https://ikikko.hatenablog.com/entry/2017/09/01/075040" target="_blank" rel="noopener">Most Valuable Advocate 賞を受賞</a></div>
+          <div class="item">Jenkinsユーザー会：Jenkinsユーザーカンファレンスの開催など。Jenkins World 2017 で <a href="https://ikikko.hatenablog.com/entry/2017/09/01/075040" target="_blank" rel="noopener">Most Valuable Advocate 賞を受賞</a></div>
           <div class="item"><a href="https://www.scrumfestfukuoka.org/" target="_blank" rel="noopener">Scrum Fest Fukuoka</a> 実行委員 / Regional Scrum Gathering Tokyo などに参加</div>
         </div>
       </div>
@@ -374,7 +374,7 @@
       title: "EBM（エビデンスベースドマネジメント）研修・導入支援",
       summary: "価値に基づくゴール設定と日々の活動のアラインメントを、研修・ワークショップと伴走支援で実現",
       body: "EBM研修・導入支援サービスを、主担当としてサービス化して提供。事業やプロダクトが提供する価値の理解と価値に基づいたゴールの設定、そのゴールにアラインメントした日々の業務活動の実施を実現できるよう、社内外のチーム・プロジェクトに対して研修・ワークショップや伴走支援を行っている。",
-      links: [{ label: "EBM研修・導入支援サービス", href: "https://www.creationline.com/services/ebm/" }, { label: "関連ブログ（クリエーションライン）", href: "https://www.creationline.com/tech-blog/agile-devops/ebm" }]
+      links: [{ label: "EBM研修・導入支援サービス", href: "https://www.creationline.com/service/ebm/" }, { label: "関連ブログ（クリエーションライン）", href: "https://www.creationline.com/tech-blog/agile-devops/ebm" }]
     },
     {
       year: "2024",
@@ -390,7 +390,7 @@
       title: "Webサービス開発会社での、チーム横断の依存関係の見える化",
       summary: "4チームの依存関係を洗い出し、クリティカルパスを可視化してスクラムオブスクラムの透明性を高めた",
       body: "Scrum@Scaleを採用しているWebサービス開発会社にて、業務の半分はあるチームAのスクラムマスターとして、もう半分はチームAを含む4チームからなるスクラムオブスクラム（SoS）に対するスクラムマスター（SoSM）として活動。SoSMとしては、特定のチームというより、チーム横断の調整を中心に支援。チーム間の依存関係を洗い出し、クリティカルパスを見えるようにすることによって、SoSの透明性を高める活動などを行った。",
-      links: [{ label: "チーム横断調整の取り組み：Scrum@Scaleを用いたスケーリングという旅の始まり", href: "https://confengine.com/conferences/scrum-fest-fukuoka-2024/proposal/19437/scrumscale" }, { label: "「Scrum@Scale研修」参加レポート", href: "https://www.creationline.com/tech-blog/62188" }]
+      links: [{ label: "チーム横断調整の取り組み：Scrum@Scaleを用いたスケーリングという旅の始まり", href: "https://confengine.com/conferences/scrum-fest-fukuoka-2024/proposal/19437/scrumscale" }, { label: "「Scrum@Scale研修」参加レポート", href: "https://www.creationline.com/tech-blog/agile-devops/agile/62188" }]
     },
     {
       year: "2021 — 2022",
@@ -406,7 +406,7 @@
       title: "アジャイル開発研修、VSM、キックオフ支援などの提供",
       summary: "アジャイル開発研修を複数の顧客企業へ合計150名以上に提供。VSM・フェニックスプロジェクト・インセプションデッキも実施",
       body: "スクラムマスターとしてチームを支援する傍ら、各種の研修やワークショップを提供。アジャイル開発研修（座学・体験をセットとして複数の顧客企業向けに合計150名以上へ提供）、バリューストリームマッピングワークショップ、DevOpsビジネスシミュレーション研修：フェニックスプロジェクト、キックオフ支援（インセプションデッキ作成ワークショップ など）。",
-      links: [{ label: "VSMワークショップの提供事例", href: "https://www.creationline.com/clientvoice/case29" }, { label: "フェニックスプロジェクト", href: "https://www.creationline.com/devops-ss/phoenix-project" }]
+      links: [{ label: "VSMワークショップの提供事例", href: "https://www.creationline.com/case/29/" }, { label: "フェニックスプロジェクト", href: "https://www.creationline.com/service/the-phoenix-project/" }]
     }
   ];
 
@@ -450,9 +450,9 @@
     "CL Meetup #30": "https://creationline.connpass.com/event/329178/",
     "アジャイルひよこクラブ": "https://agile-hiyoko-club.connpass.com/event/238670/",
     "Scrum Fest Mikawa 2021": "https://www.scrumfestmikawa.org/2021",
-    "XP祭り2021 @ Online": "http://xpjug.com/xp2021/",
+    "XP祭り2021 @ Online": null,
     "Agile Tour Osaka × miniPLoP 2020": "https://www.kokuchpro.com/event/8f4b35513c024ab78bc84c9b4cbcf81a/",
-    "XP祭り2020 @ Online": "http://xpjug.com/xp2020/",
+    "XP祭り2020 @ Online": null,
     "VSMワークショップ": "https://project-is-burning.connpass.com/event/181797/",
     "インセプションデッキ ワークショップ": "https://project-is-burning.connpass.com/event/178666/",
     "カンバンボードの上手な活用術（初級編）": "https://project-is-burning.connpass.com/event/172700/",
@@ -460,25 +460,25 @@
     "CircleCI ユーザーコミュニティミートアップ #4": "https://circleci.connpass.com/event/125622/",
     "DevLOVE関西": "https://devlove-kansai.doorkeeper.jp/events/86809",
     "eureka x Nulab スクラム開発の現場": "https://eure.connpass.com/event/74590/",
-    "第11回 Jenkins勉強会": "https://jenkins.jp/",
+    "第11回 Jenkins勉強会": null,
     "Geeks Who Drink in Tokyo -Agile Team Edition-": "https://nulab.connpass.com/event/63537/",
-    "第10回 Jenkins勉強会": "https://jenkins.jp/",
+    "第10回 Jenkins勉強会": null,
     "Regional SCRUM GATHERING Tokyo 2017": "https://2017.scrumgatheringtokyo.org/",
     "第9回 Jenkins勉強会": "https://jenkins.connpass.com/event/35030/",
     "第9回 コンテナ型仮想化の情報交換会＠福岡": "https://ct-study.connpass.com/event/28449/",
     "Developers Summit 2015 FUKUOKA": "https://event.shoeisha.jp/devsumi/20150914",
     "NUCON": "https://nulab.com/ja/blog/nulab/nucon-coming-soon/"
   };
-  const withEvent = t => { t.eventHref = EVENT_URLS[t.event] || t.href; };
+  const withEvent = t => { t.eventHref = t.event in EVENT_URLS ? EVENT_URLS[t.event] : t.href; };
 
   const talks = [
     { date: "2025/09/12", event: "組織アジャイル + プロダクトチーム", title: "パネルディスカッション", href: "https://redjourney.connpass.com/event/363684/" },
     { date: "2024/04/16", event: "DevOpsDays Tokyo 2024", title: "4 Keys Metricsだけじゃない！価値に目を向けたメトリクス：EBMに触れてみよう", href: "https://www.docswell.com/s/ikikko/Z38X9Y-get-in-touch-with-ebm" },
     { date: "2025/03/17", event: "Scrum Fest Kanagawa 2025 -春の陣-", title: "スクラムだけじゃない！アジャイルを実践するための普遍的なパターン「アジャイルのカタ」", href: "https://www.docswell.com/s/ikikko/5MX2LN-agile-kata-yet-another-scrum" },
     { date: "2023/03/07", event: "CL Meetup #6", title: "ワークショップを「あー楽しかった」で終わらせない！次につながるアクションの定め方", href: "https://www.docswell.com/s/ikikko/KNRMDQ-how-to-plan-the-action-with-workshop" },
-    { date: "2022/11/04", event: "Scrum Fest Sapporo 2022", title: "スクラムマスターの頭の中：あのときスクラムマスターは何を考えていたのか？", href: "https://www.docswell.com/s/ikikko/KE2LQZ-2022-11-04-004804" },
+    { date: "2022/11/04", event: "Scrum Fest Sapporo 2022", title: "スクラムマスターの頭の中：あのときスクラムマスターは何を考えていたのか？", href: "https://www.docswell.com/s/ikikko/KE2LQZ-in-scrum-masters-mind" },
     { date: "2022/05/21", event: "Scrum Fest Niigata 2022", title: "半年前の僕らを超えろ！自動テストに向き合いながら、一歩ずつ進もうとしている現場のお話", href: "https://www.docswell.com/s/ikikko/517LV5-baby-step-field-with-automation-test" },
-    { date: "2021/01/06", event: "Regional SCRUM GATHERING Tokyo 2021", title: "『The Great ScrumMaster』翻訳チームの話", href: "https://confengine.com/regional-scrum-gathering-tokyo-2021/proposal/15054/the-great-scrummaster" }
+    { date: "2021/01/06", event: "Regional SCRUM GATHERING Tokyo 2021", title: "『The Great ScrumMaster』翻訳チームの話", href: "https://confengine.com/conferences/regional-scrum-gathering-tokyo-2021/proposal/15054/the-great-scrummaster" }
   ];
 
   const olderTalks = [
@@ -487,21 +487,21 @@
     { date: "2022/02/24", event: "アジャイルひよこクラブ", title: "Scrum.orgのEVIDENCE-BASED MANAGEMENT(EBM) を受けてきたお話", href: "https://speakerdeck.com/ikikko/taking-ebm-assessment-in-scrum-dot-org" },
     { date: "2021/10/02", event: "Scrum Fest Mikawa 2021", title: "えっ、まだユニットテスト書いてない現場があるんですか？", href: "https://speakerdeck.com/ikikko/why-dont-you-write-unit-tests" },
     { date: "2021/09/18", event: "XP祭り2021 @ Online", title: "2人のスクラムマスターが、新しい現場に飛び込んでみたときのお話", href: "https://docs.google.com/presentation/d/1eQuAoOtxp9wAL7txwSXfNr1uVzFx2O9ijutXfE4e7AY/edit" },
-    { date: "2020/12/22", event: "Agile Tour Osaka × miniPLoP 2020", title: "SCRUMMASTER THE BOOKで広がるスクラムマスターの世界", href: "https://www.slideshare.net/ikikko/scrummaster-the-book" },
-    { date: "2020/09/19", event: "XP祭り2020 @ Online", title: "SCRUMMASTER THE BOOK翻訳活動における、リモート x モブ実践", href: "https://www.slideshare.net/ikikko/scrummaster-the-book-x" },
+    { date: "2020/12/22", event: "Agile Tour Osaka × miniPLoP 2020", title: "SCRUMMASTER THE BOOKで広がるスクラムマスターの世界", href: "https://www.slideshare.net/slideshow/scrummaster-the-book/240637782" },
+    { date: "2020/09/19", event: "XP祭り2020 @ Online", title: "SCRUMMASTER THE BOOK翻訳活動における、リモート x モブ実践", href: "https://www.slideshare.net/slideshow/scrummaster-the-book-x/238547549" },
     { date: "2020/07/21", event: "VSMワークショップ", title: "バリューストリームマッピング", href: "https://speakerdeck.com/nulabinc/what-is-a-value-stream-mapping" },
     { date: "2020/06/30", event: "インセプションデッキ ワークショップ", title: "インセプションデッキとは", href: "https://speakerdeck.com/nulabinc/what-is-a-inception-deck" },
     { date: "2020/04/27", event: "カンバンボードの上手な活用術（初級編）", title: "カンバンボード活用術", href: "https://speakerdeck.com/nulabinc/good-usage-of-kanban-board" },
     { date: "2019/07/29", event: "京都アジャイル勉強会 #91", title: "アジャイルに有効な「ボード」の最適解を本気出して考えてみた", href: "https://backlog.com/ja/blog/ultimate-agile-board/" },
     { date: "2019/05/28", event: "CircleCI ユーザーコミュニティミートアップ #4", title: "Orbs開発の流れ 〜はじめの一歩から、組織的にメンテしていくための環境構築まで", href: "https://speakerdeck.com/nulabinc/flow-of-orbs-development" },
     { date: "2019/03/08", event: "DevLOVE関西", title: "プロジェクトを成功させるためのWIPの取り扱いとメンバー構成", href: "https://speakerdeck.com/nulabinc/wip-and-members-for-project-goal" },
-    { date: "2018/02/23", event: "アジャイルひよこクラブ", title: "スクラム風でのつまずき体験から学んだこと", href: "https://www.slideshare.net/ikikko/ss-88893441" },
+    { date: "2018/02/23", event: "アジャイルひよこクラブ", title: "スクラム風でのつまずき体験から学んだこと", href: "https://www.slideshare.net/slideshow/ss-88893441/88893441" },
     { date: "2018/01/12", event: "eureka x Nulab スクラム開発の現場", title: "2人のアジャイルコーチが語る、とある現場支援の回想録", href: "https://speakerdeck.com/nulabinc/memoir-about-a-field-support-by-2-agile-coaches" },
-    { date: "2017/11/08", event: "第11回 Jenkins勉強会", title: "Jenkins world 2017の報告", href: "https://www.slideshare.net/ikikko/jenkins-world-2017-81751611" },
+    { date: "2017/11/08", event: "第11回 Jenkins勉強会", title: "Jenkins world 2017の報告", href: "https://www.slideshare.net/slideshow/jenkins-world-2017-81751611/81751611" },
     { date: "2017/08/25", event: "Geeks Who Drink in Tokyo -Agile Team Edition-", title: "現場リーダーが変わっていくなかで身につけたもの", href: "https://speakerdeck.com/nulabinc/what-a-leader-learned-in-changing" },
     { date: "2017/07/07", event: "第10回 Jenkins勉強会", title: "プルリクエストCI時のTIPSとJenkinsおじさん", href: "https://speakerdeck.com/nulabinc/pullrequest-ci-and-jenkins-master" },
     { date: "2017/01/13", event: "Regional SCRUM GATHERING Tokyo 2017", title: "個人プレイからチームプレイへと変革する組織", href: "https://speakerdeck.com/nulabinc/ge-ren-pureikaratimupureiheto-bian-ge-suruzu-zhi" },
-    { date: "2016/08/10", event: "第9回 Jenkins勉強会", title: "Jenkins 2を使った究極のpipeline", href: "https://www.slideshare.net/ikikko/jenkins-2pipeline-64866625" },
+    { date: "2016/08/10", event: "第9回 Jenkins勉強会", title: "Jenkins 2を使った究極のpipeline", href: "https://www.slideshare.net/slideshow/jenkins-2pipeline-64866625/64866625" },
     { date: "2016/04/23", event: "第9回 コンテナ型仮想化の情報交換会＠福岡", title: "Docker in CI", href: "https://speakerdeck.com/nulabinc/docker-in-ci-1" },
     { date: "2015/09/14", event: "Developers Summit 2015 FUKUOKA", title: "継続的インテグレーションの過去・現在・そして未来 〜ヌーラボの事例と共に考える〜", href: "https://speakerdeck.com/nulabinc/ji-sok-de-integuresiyonfalseguo-qu-xian-zai-sositewei-lai-nurabofalseshi-li-togong-nikao-eru" },
     { date: "2014/02/04", event: "NUCON", title: "職人任せにしないインフラ構築/運用 〜 DevOps時代を生きぬくために 〜", href: "https://speakerdeck.com/nulabinc/yun-yong-devopsshi-dai-wosheng-kinukutameni" }
@@ -526,7 +526,8 @@
       { label: "PSM-AIE", img: CERT_BASE + "psm-aie.png", href: SO + "professional-scrum-master-ai-essentials-certification" },
       { label: "PSPO I", img: CERT_BASE + "pspoi.png", href: SO + "professional-scrum-product-owner-i-certification" },
       { label: "PSPO II", img: CERT_BASE + "pspoii.png", href: SO + "professional-scrum-product-owner-ii-certification" },
-      { label: "PSPO-AIE", img: CERT_BASE + "pspo-aie.png", href: "https://www.scrum.org/professional-scrum-product-ownertm-ai-essentials-certification" },
+      { label: "PSPO III", img: CERT_BASE + "pspoiii.png", href: SO + "professional-scrum-product-owner-iii-assessment" },
+      { label: "PSPO-AIE", img: CERT_BASE + "pspo-aie.png", href: SO + "professional-scrum-product-owner-ai-essentials-certification" },
       { label: "PAL I", img: CERT_BASE + "pali.png", href: SO + "professional-agile-leadership-certification" },
       { label: "PAL-EBM", img: CERT_BASE + "pal-ebm.png", href: SO + "professional-agile-leadership-evidence-based-management-certification" },
       { label: "PSFS", img: CERT_BASE + "psfs.png", href: SO + "professional-scrum-facilitation-skills-certification" },
@@ -540,7 +541,7 @@
       { label: "PFMS", img: CERT_BASE + "pfms.png", href: "https://prokanban.org/product/pfms" }
     ]},
     { org: "その他", items: [
-      { label: "DASA DevOps Fundamentals", img: CERT_BASE + "devops-fundamentals.png", href: "https://www.dasa.org/products/talent-products/certification-programs/dasa-devops-fundamentals/" },
+      { label: "DASA DevOps Fundamentals", img: CERT_BASE + "devops-fundamentals.png", href: "https://dasa.org/certifications/devops-fundamentals/" },
       { label: "アジャイルのカタ ファンダメンタルズ", img: CERT_BASE + "akpf.png", href: "https://agilekata.jp/" }
     ]}
   ];
@@ -604,6 +605,10 @@
     </details>
   `).join("");
 
+  const eventLink = t => t.eventHref
+    ? `<a class="event" href="${esc(t.eventHref)}" target="_blank" rel="noopener">${esc(t.event)}</a>`
+    : `<span class="event">${esc(t.event)}</span>`;
+
   // --- render: featured ---
   document.getElementById("featured-grid").innerHTML = featured.map(f => `
     <div class="featured-item">
@@ -614,14 +619,14 @@
       </a>
       <div class="date">${esc(f.date)}</div>
       <a class="title" href="${esc(f.href)}" target="_blank" rel="noopener">${esc(f.title)}</a>
-      <a class="event" href="${esc(f.eventHref)}" target="_blank" rel="noopener">${esc(f.event)}</a>
+      ${eventLink(f)}
     </div>
   `).join("");
 
   const talkRow = t => `
     <div class="talk-row">
       <span class="date">${esc(t.date)}</span>
-      <span><a href="${esc(t.href)}" target="_blank" rel="noopener">${esc(t.title)}</a><a class="event" href="${esc(t.eventHref)}" target="_blank" rel="noopener">${esc(t.event)}</a></span>
+      <span><a href="${esc(t.href)}" target="_blank" rel="noopener">${esc(t.title)}</a>${eventLink(t)}</span>
     </div>
   `;
   document.getElementById("recent-talks").innerHTML = recentTalks.map(talkRow).join("");
